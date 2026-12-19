@@ -1,0 +1,1 @@
+"""StackMind backend package."""
