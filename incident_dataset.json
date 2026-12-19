@@ -1,0 +1,20 @@
+[
+  {
+    "incident": "Database connection failed",
+    "root_cause": "Connection limit reached",
+    "solution": "Adjust connection pool settings",
+    "outcome": "Database working successfully"
+  },
+  {
+    "incident": "Server response is slow",
+    "root_cause": "High CPU usage",
+    "solution": "Optimize resource-intensive processes",
+    "outcome": "Server response improved"
+  },
+  {
+    "incident": "Repeated login failures",
+    "root_cause": "Expired authentication token",
+    "solution": "Renew the authentication token",
+    "outcome": "User authentication restored"
+  }
+]

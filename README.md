@@ -97,6 +97,18 @@ The retrieval method must accept `incident` and `limit` keyword arguments and re
 
 Until configured, Hindsight retrieval and history safely return no fabricated results.
 
+## Standalone Hindsight memory module
+
+The root-level `hindsight_memory.py` module provides separate RETAIN, RECALL, and REFLECT operations using the `hindsight-client` package. Configure `HINDSIGHT_BASE_URL` and `HINDSIGHT_API_KEY` in `.env` before using it. It stores memories in the `incident-response-agent` bank.
+
+The module exposes:
+
+- `store_incident()` – Store an incident with its confirmed root cause, solution, and outcome.
+- `retrieve_incidents()` – Retrieve remembered incidents matching a search query.
+- `get_memory_insights()` – Generate insights from remembered incidents.
+
+Run `python test_hindsight.py` to exercise these operations against the configured Hindsight service. This standalone module is distinct from the backend's `HindsightConnector`, which remains an integration boundary until its adapter contract is configured.
+
 ## Testing
 
 Run the Groq model and all three built-in incident samples:
